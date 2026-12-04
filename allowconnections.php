@@ -142,8 +142,6 @@ function quizaccess_oneconnection_export_table(string $download, string $sql, ar
     $mimetype = 'text/csv';
     $extension = '.csv';
     $delimiter = ',';
-    // The escape character is passed explicitly, as relying on its default value is deprecated since PHP 8.4.
-    // The empty string switches the proprietary escaping off, quotes are doubled as usual in CSV files.
 
     header('Content-Type: ' . $mimetype . '; charset=utf-8');
     header('Content-Disposition: attachment; filename="' . $filename . $extension . '"');
@@ -160,6 +158,8 @@ function quizaccess_oneconnection_export_table(string $download, string $sql, ar
         get_string('changeinconnection', 'quizaccess_oneconnection'),
         get_string('changeallowed', 'quizaccess_oneconnection'),
     ];
+    // The escape character is passed explicitly, as relying on its default value is deprecated since PHP 8.4.
+    // The empty string switches the proprietary escaping off, quotes are doubled as usual in CSV files.
     fputcsv($out, $headers, $delimiter, '"', '');
 
     // Data rows.
