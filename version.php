@@ -27,8 +27,9 @@
 defined('MOODLE_INTERNAL') || die();
 
 $plugin->component = 'quizaccess_oneconnection';
-$plugin->version = 2026030200; // Plugin version (date-based).
-$plugin->release = '5.1.1';
+// The version must stay below 2026100500, the version of the first release for Moodle 5.3.
+$plugin->version = 2026030201;
+$plugin->release = '5.1.2';
 $plugin->maturity = MATURITY_STABLE;
 $plugin->requires = 2025041400; // Moodle 5.0.
 $plugin->supported = [500, 502];

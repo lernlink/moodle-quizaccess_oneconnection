@@ -4,7 +4,7 @@ moodle-quizaccess_oneconnection
 Changes
 -------
 
-### Unreleased
+### 5.1.2
 
 * 2026-12-04 - Improvement: Declare Moodle 5.0 to 5.2 as the supported versions of this branch in version.php and README.md, as Moodle 5.3 gets a release of its own.
 * 2026-12-04 - Tests: Run Moodle Plugin CI against Moodle 5.0, 5.1 and 5.2 with the full Moodle Code Checker ruleset and add the PHPDoc and Grunt checks.
