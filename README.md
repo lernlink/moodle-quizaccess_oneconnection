@@ -146,45 +146,7 @@ Version 5.0+ features were developed based on specifications by **Marco Lehre**,
 
 ## Changelog
 
-### Version 5.1.1 (build 2026030200) - March 2026
-
-**Bug Fixes:**
-- Namespaced all CSS selectors to avoid global impact on quiz pages
-- Migrated JavaScript to ES6 modules
-
-### Version 5.1.0 (build 2025121600) - December 2025
-
-**Major Features:**
-- Added comprehensive "Allow connection changes" management page
-- Bulk unlock actions for multiple students simultaneously
-- Advanced filtering options (by enrollment status, attempt state, user groups)
-- Persistent audit logging with full change history
-- CSV and Excel export functionality
-- Pagination, sorting, and initials bar for large courses
-
-**Capabilities:**
-- New capability `quizaccess/oneconnection:editenabled` to control access to quiz setting
-- Enhanced `quizaccess/oneconnection:allowchange` for connection management
-
-**Localization:**
-- Full German translation
-- AMOS translation toolkit support
-
-**Privacy & Compliance:**
-- Complete GDPR privacy provider implementation
-- Audit trail for all connection changes
-- Backup/Restore API support
-
-**Technical:**
-- Minimum requirement: Moodle 5.0
-- Security: SHA-256 hashing with salt for session fingerprints
-- Database: New tables for audit logging
-
-**ETH Zürich Requirements Fulfilled:**
-1. ✅ Bulk action support for connection changes
-2. ✅ Visible change history for each attempt
-3. ✅ All GUI texts in AMOS translation toolkit
-4. ✅ Role-specific permission for editing quiz setting
+See [CHANGES.md](CHANGES.md).
 
 ## License
 
