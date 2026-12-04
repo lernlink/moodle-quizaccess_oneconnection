@@ -6,6 +6,7 @@ Changes
 
 ### Unreleased
 
+* 2026-12-04 - Bugfix: Keep the leading zero of the day in the file name of the exported table, e.g. 20261204 instead of 2026124.
 * 2026-12-04 - Bugfix: Pass the escape character to fputcsv() explicitly. Relying on its default value is deprecated since PHP 8.4 and broke the CSV export of the 'Allow connection changes' page on sites which display PHP notices.
 * 2026-12-04 - Cleanup: Describe in README.md where the 'Allow connection changes' page is really linked from.
 * 2026-12-04 - Tests: Add PHPUnit and Behat tests.
