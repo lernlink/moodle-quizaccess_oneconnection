@@ -4,8 +4,7 @@ A Moodle quiz access rule plugin that prevents students from continuing a quiz a
 
 ## Requirements
 
-*   **Moodle 5.0 or later**
-*   Tested and confirmed working with Moodle 5.0 and 5.1
+This plugin requires Moodle 5.3+
 
 ## Installation
 
