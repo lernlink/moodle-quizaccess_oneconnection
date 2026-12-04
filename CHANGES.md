@@ -6,6 +6,7 @@ Changes
 
 ### Unreleased
 
+* 2026-12-04 - Bugfix: Pass the escape character to fputcsv() explicitly. Relying on its default value is deprecated since PHP 8.4 and broke the CSV export of the 'Allow connection changes' page on sites which display PHP notices.
 * 2026-12-04 - Cleanup: Describe in README.md where the 'Allow connection changes' page is really linked from.
 * 2026-12-04 - Tests: Add PHPUnit and Behat tests.
 * 2026-12-04 - Bugfix: Remove a use statement without effect from allowconnections.php. It raised a PHP warning which broke the first load of the 'Allow connection changes' page on sites which display PHP warnings.

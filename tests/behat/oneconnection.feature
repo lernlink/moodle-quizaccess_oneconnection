@@ -105,6 +105,21 @@ Feature: Block concurrent connections to a quiz attempt
     And I should see "Student 1"
     And I should not see "Student 2"
 
+  Scenario: The list of attempts can be downloaded
+    Given user "student1" has started an attempt at quiz "Quiz 1"
+    And user "student2" has attempted "Quiz 1" with responses:
+      | slot | response |
+      | 1    | True     |
+    When I am on the "Quiz 1" "quiz activity" page logged in as "teacher1"
+    And I follow "Allow connection changes"
+    Then the "Download" button of the list of attempts should download a file that:
+      | Contains text | "First name Last name","Email address","Attempt status","Change in connection","Change allowed" |
+      | Contains text | "Student 1",student1@example.com,"In progress","Allow change",                                  |
+      | Contains text | "Student 2",student2@example.com,Finished,"Not possible",                                       |
+    And I set the field "Download table data as" to "Microsoft Excel (.xlsx)"
+    And the "Download" button of the list of attempts should download a file that:
+      | Contains file in zip | xl/worksheets/sheet1.xml |
+
   @javascript
   Scenario: A teacher allows a change in connection for several attempts at once
     Given user "student1" has started an attempt at quiz "Quiz 1"
