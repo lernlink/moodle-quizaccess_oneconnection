@@ -31,3 +31,4 @@ $plugin->version = 2026030200; // Plugin version (date-based).
 $plugin->release = '5.1.1';
 $plugin->maturity = MATURITY_STABLE;
 $plugin->requires = 2025041400; // Moodle 5.0.
+$plugin->supported = [500, 502];

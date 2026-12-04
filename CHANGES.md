@@ -6,6 +6,7 @@ Changes
 
 ### Unreleased
 
+* 2026-12-04 - Improvement: Declare Moodle 5.0 to 5.2 as the supported versions of this branch in version.php and README.md, as Moodle 5.3 gets a release of its own.
 * 2026-12-04 - Tests: Run Moodle Plugin CI against Moodle 5.0, 5.1 and 5.2 with the full Moodle Code Checker ruleset and add the PHPDoc and Grunt checks.
 * 2026-12-04 - Bugfix: Keep the leading zero of the day in the file name of the exported table, e.g. 20261204 instead of 2026124.
 * 2026-12-04 - Bugfix: Pass the escape character to fputcsv() explicitly. Relying on its default value is deprecated since PHP 8.4 and broke the CSV export of the 'Allow connection changes' page on sites which display PHP notices.
