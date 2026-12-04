@@ -35,8 +35,6 @@ require_once($CFG->libdir . '/tablelib.php');
 require_once($CFG->dirroot . '/mod/quiz/accessrule/oneconnection/classes/form/allowconnections_settings_form.php');
 require_once($CFG->dirroot . '/mod/quiz/accessrule/oneconnection/lib.php');
 
-use core_user;
-
 /**
  * Export the Allow connections table as CSV or Excel.
  *
