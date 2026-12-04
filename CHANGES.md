@@ -6,6 +6,7 @@ Changes
 
 ### Unreleased
 
+* 2026-12-04 - Bugfix: Remove a use statement without effect from allowconnections.php. It raised a PHP warning which broke the first load of the 'Allow connection changes' page on sites which display PHP warnings.
 * 2026-12-04 - Cleanup: Adopt the new Moodle Marketplace URL in README.md
 * 2026-12-04 - Prepare compatibility for Moodle 5.3.
 * 2026-12-04 - Cleanup: Move the changelog from README.md to CHANGES.md.
