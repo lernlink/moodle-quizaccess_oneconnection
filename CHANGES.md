@@ -4,7 +4,7 @@ moodle-quizaccess_oneconnection
 Changes
 -------
 
-### Unreleased
+### v5.3-r1
 
 * 2026-12-04 - Bugfix: Keep the leading zero of the day in the file name of the exported table, e.g. 20261204 instead of 2026124.
 * 2026-12-04 - Bugfix: Pass the escape character to fputcsv() explicitly. Relying on its default value is deprecated since PHP 8.4 and broke the CSV export of the 'Allow connection changes' page on sites which display PHP notices.
