@@ -139,7 +139,7 @@ Version 5.0+ features were developed based on specifications by **Marco Lehre**,
 
 ## Links
 
-*   **Plugin Page:** https://moodle.org/plugins/quizaccess_oneconnection
+*   **Plugin Page:** https://marketplace.moodle.com/plugins/quizaccess_oneconnection
 *   **Latest Code:** https://github.com/lernlink/moodle-quizaccess_oneconnection
 *   **Issue Tracker:** https://github.com/lernlink/moodle-quizaccess_oneconnection/issues
 
