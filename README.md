@@ -30,7 +30,7 @@ This plugin prevents students from accessing the same quiz attempt from multiple
 - **Secure hashing:** Uses SHA-256 with salt for session fingerprinting
 
 ### Management & Monitoring
-- **Dedicated management page:** "Allow connection changes" page accessible from the Results tab
+- **Dedicated management page:** "Allow connection changes" page accessible from the quiz page
 - **Bulk actions:** Allow connection changes for multiple students simultaneously
 - **Advanced filtering:** Filter by enrolled users, attempt status, and user groups
 - **Sorting & pagination:** Sort by any column, use initials bar for quick navigation
@@ -64,8 +64,7 @@ This plugin prevents students from accessing the same quiz attempt from multiple
 When students need to switch devices (e.g., technical issues, computer restart, exam room change):
 
 1.  Navigate to the quiz
-2.  Click the **"Results"** tab
-3.  Select **"Allow connection changes"** from the dropdown menu
+2.  Click the **"Allow connection changes"** button below the notice about blocked connections
 
 On the management page you can:
 
