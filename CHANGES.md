@@ -6,6 +6,7 @@ Changes
 
 ### Unreleased
 
+* 2026-12-04 - Cleanup: Adopt the new Moodle Marketplace URL in README.md
 * 2026-12-04 - Cleanup: Move the changelog from README.md to CHANGES.md.
 * 2026-12-04 - Cleanup: Adhere to Moodle coding style, add the missing links to README.md and remove the German language file, as translations are maintained on lang.moodle.org - Thanks to Luca Bösch.
 
