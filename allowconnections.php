@@ -48,7 +48,7 @@ function quizaccess_oneconnection_export_table(string $download, string $sql, ar
     global $DB;
 
     // The file extension will be added automatically by the export library.
-    $filename = clean_filename($quiz->name . '_allowconnections_' . userdate(time(), '%Y%m%d-%H%M'));
+    $filename = clean_filename($quiz->name . '_allowconnections_' . userdate(time(), '%Y%m%d-%H%M', 99, false));
 
     // Excel export using the core dataformat API.
     if ($download === 'excel') {
